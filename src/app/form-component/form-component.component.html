@@ -1,0 +1,54 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <form [formGroup]="signUpForm" (ngSubmit)='onSubmit()'>
+
+                <!-- UserName Field -->
+                <div class="form-group">
+                    <label>UserName</label>
+                    <input type="text" class="form-control" formControlName="username">
+                    <span class="helpblock"
+                        *ngIf=" ! signUpForm.get('username').valid && signUpForm.get('username').touched">
+                        <span *ngIf="signUpForm.get('username').errors.required">Pls Enter an Valid username</span>
+                        <span *ngIf="signUpForm.get('username').errors.usernameRestricted"> User Name is already
+                            exist</span>
+                    </span>
+                </div>
+
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="text" class="form-control" formControlName="email">
+                    <span class="helpblock" *ngIf=" ! signUpForm.get('email').valid && signUpForm.get('email').touched">
+
+                        <span *ngIf="signUpForm.get('email').errors.required">Pls Enter an Valid email</span>
+                        <span *ngIf="signUpForm.get('email').errors.emailIsRestricted"> Email already Exist</span>
+                    </span>
+                </div>
+
+                <!-- password Field -->
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="text" class="form-control" formControlName="password">
+                    <span class="helpblock"
+                        *ngIf=" ! signUpForm.get('password').valid && signUpForm.get('password').touched">
+
+                        <span *ngIf="signUpForm.get('password').errors.required">Pls Enter a password</span>
+                        <span *ngIf="signUpForm.get('password').errors.epasswordNotStrong"> Password is not
+                            strong</span>
+                    </span>
+                </div>
+
+
+
+
+                <!-- Submit Button -->
+                <div>
+                    <button type="submit" class="btn btn-primary">Add</button>
+                </div>
+
+
+            </form>
+        </div>
+    </div>
+</div>

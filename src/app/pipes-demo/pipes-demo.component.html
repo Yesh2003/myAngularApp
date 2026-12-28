@@ -1,0 +1,35 @@
+<div class="container">
+    <div class="row">
+        <div class="col-xs-12">
+            <h3>Enter a string</h3>
+            <input class="form-control" type="text" [(ngModel)]="inptext" placeholder="Enter a text here"/>
+            <br>
+            <p>{{inptext|lowercase}}</p>
+            <p *ngIf="inptext">converted into lowercases</p>
+
+     <p>
+                {{inptext|uppercase}}
+            </p>
+            <p *ngIf="inptext">converted into UpperCase</p>
+
+            <!--   <p>{{person|json}}</p>  It will convert it into JSON Strings-->
+             <!-- <p>{{date|date:'dd/MM/YYYY'}}</p>          We can specify the date format which can be used later -->
+                <!-- <p>{{inptext|slice:2:4}}</p>           Perform slicing on text dynamically-->
+
+          <div class="form-group">
+             <input class="form-control" type="text" [(ngModel)]="inpname" placeholder="Enter-Name">
+            <br>
+                <input class="form-control" type="text" [(ngModel)]="inpgen" placeholder="Enter-Gender">
+          </div>
+               
+                <p>{{inpname|removenums:inpgen}}</p>   <!-- It will print an hello message by including MR for male and Miss for Female-->
+
+
+
+              
+
+        </div> 
+    </div>
+  </div>
+
+

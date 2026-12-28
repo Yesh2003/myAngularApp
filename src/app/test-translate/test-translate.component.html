@@ -1,0 +1,13 @@
+<p>test-translate works!</p>
+<div>
+    <h3>my name is :{{'Dashboard.MYNAME'|translate}}</h3>
+    <h2>{{ 'HOME.TITLE' | translate }}</h2>
+    <label>
+        {{ 'HOME.SELECT' | translate}}
+
+        <select #langSelect (change)="trans.use(langSelect.value)">
+            <option *ngFor="let lang of trans.getLangs()" [value]="lang" [selected]="lang === trans.currentLang">{{ lang
+                }}</option>
+        </select>
+    </label>
+</div>

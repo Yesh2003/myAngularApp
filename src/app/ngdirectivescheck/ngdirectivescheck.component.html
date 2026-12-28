@@ -1,0 +1,9 @@
+<p [ngStyle]="{backgroundColor:getcolor()}">  {{server}} with ID : {{serverID}} is {{status()}}</p> 
+
+<!--Ng-class dynamically allow css classes-->
+<p  *ngIf="this.serverstat==='online'" [ngClass]="{on:serverstat=== 'online'}" >
+
+     Machine Completely Working Fine and status is updated bug status is zero
+</p> 
+
+<li *ngFor="let i of item">{{i.name}}</li>

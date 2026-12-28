@@ -1,0 +1,37 @@
+<div class="row">
+    <div class="col-xs-12">
+        <button class="btn btn-primary">
+          Add Recipe
+        </button>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-xs-12">
+        <a 
+        href="#" 
+        class="list-group-item clearfix"
+        *ngFor="let r of recipeslist">
+        <div class="pull-left">
+
+            <h2 class="list-group-item-heading">
+              {{ r.name}} 
+            </h2>
+            
+            <p class="list-group-item-text" style="font-size: 20px;">
+              {{r.description}}
+            </p>
+        </div>
+        <span class="pull-right">
+            <img 
+            [src]="r.imgpath"
+            alt="r.name"
+            class="img-responsive"
+            style="max-height: 50px;"
+            >
+        </span>
+
+        </a>
+        <app-recipe-item></app-recipe-item>
+    </div>
+</div>

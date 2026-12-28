@@ -1,0 +1,25 @@
+<!-- <ng-multiselect-dropdown [placeholder]="'custom placeholder'" [settings]="dropdownSettings" [data]="dropdownList"
+    [(ngModel)]="selectedItems">
+</ng-multiselect-dropdown>
+
+<br>
+<button (click)="showSelected()">click</button> -->
+<!-- app.component.html -->
+
+<!-- 
+<div class="dropdown" dropdown>
+    <button id="dropdownMenuButton" dropdownToggle type="button" class="btn btn-secondary dropdown-toggle">
+        Dropdown button
+    </button>
+    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+        <li *ngFor="let item of dropdownList">
+            <a class="dropdown-item" (click)="showSelected(item)">{{item }}</a>
+        </li>
+    </ul>
+</div> -->
+
+<div class="dropdown">
+    <select [(ngModel)]="selectedName">
+        <option *ngFor="let name of names" [value]="name">{{ name }}</option>
+    </select>
+</div>
